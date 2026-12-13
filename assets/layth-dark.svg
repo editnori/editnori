@@ -151,7 +151,7 @@
 <circle cx="291.00" cy="10.35" r="6.40" fill="#102631" opacity="1"/>
 <circle cx="291.00" cy="10.35" r="4.50" fill="#ffad7a" opacity="1"/>
 </g>
-<text x="48" y="78" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" text-anchor="start" font-weight="600" font-size="23" letter-spacing="2" fill="#83e0c9">PharmD  ·  MS</text>
+<text x="48" y="78" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" text-anchor="start" font-weight="600" font-size="23" letter-spacing="2" fill="#83e0c9">PharmD, MS</text>
 <text x="44" y="182" font-family="Georgia, Cambria, DejaVu Serif, serif" text-anchor="start" font-weight="500" font-size="79" letter-spacing="-3" fill="#f1f7f6">Layth Qassem</text>
 <text x="48" y="246" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif" text-anchor="start" font-weight="400" font-size="26" letter-spacing="0.15" fill="#f1f7f6">Clinical research software</text>
 </g>
