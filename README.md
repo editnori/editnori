@@ -1,4 +1,6 @@
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/layth-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/layth-dark.svg">
   <source media="(max-width: 600px)" srcset="./assets/layth-mobile.svg">
   <img src="./assets/layth.svg" width="100%" alt="Layth Qassem, PharmD, MS. Clinical research software.">
 </picture>
@@ -11,6 +13,8 @@ I build tools for clinical research. When a model gets 17 of 20 predictions righ
 
 <a href="https://genomicresistance.com/#count">
   <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/practice-mobile-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/practice-dark.svg">
     <source media="(max-width: 600px)" srcset="./assets/practice-mobile.svg">
     <img src="./assets/practice.svg" width="100%" alt="In the practice set the model got 0 of 2 resistant samples and 17 of 18 susceptible samples right.">
   </picture>
