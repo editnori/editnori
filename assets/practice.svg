@@ -1,54 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="194" viewBox="0 0 830 194" role="img" aria-labelledby="title description">
 <title id="title">What did 85% accuracy miss?</title><desc id="description">Grouped by the lab result, the model got 0 of 2 resistant samples and 17 of 18 susceptible samples right in a practice set.</desc>
-<rect x="1" y="1" width="1198" height="274" rx="18" fill="#f3f8f6" stroke="#c4d9d4" stroke-width="2"/>
-<text x="39" y="54" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif" text-anchor="start" font-weight="650" font-size="24" letter-spacing="0" fill="#19353f">20 practice samples</text>
-<text x="1160" y="54" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif" text-anchor="end" font-weight="500" font-size="21" letter-spacing="0" fill="#46646b">17 correct   ·   3 errors</text>
-<path d="M39.00 82.00L1161.00 82.00" stroke="#c4d9d4" stroke-width="1.7" opacity="1" fill="none" stroke-linecap="round"/>
-<text x="40" y="147" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif" text-anchor="start" font-weight="600" font-size="24" letter-spacing="0" fill="#19353f">Resistant</text>
-<circle cx="251.00" cy="139.00" r="15.40" fill="#fce8db" opacity="1"/>
-<circle cx="251" cy="139" r="14.4" stroke="#b73e26" stroke-width="2.4" fill="none"/>
-<path d="M246.1 134.1l9.9 9.9m0 -9.9l-9.9 9.9" stroke="#b73e26" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="290.00" cy="139.00" r="15.40" fill="#fce8db" opacity="1"/>
-<circle cx="290" cy="139" r="14.4" stroke="#b73e26" stroke-width="2.4" fill="none"/>
-<path d="M285.1 134.1l9.9 9.9m0 -9.9l-9.9 9.9" stroke="#b73e26" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="1160" y="147" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif" text-anchor="end" font-weight="600" font-size="22" letter-spacing="0" fill="#b73e26">0 of 2 correct</text>
-<text x="40" y="225" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif" text-anchor="start" font-weight="600" font-size="24" letter-spacing="0" fill="#19353f">Susceptible</text>
-<circle cx="251.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M244.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="290.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M283.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="329.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M322.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="368.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M361.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="407.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M400.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="446.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M439.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="485.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M478.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="524.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M517.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="563.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M556.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="602.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M595.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="641.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M634.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="680.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M673.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="719.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M712.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="758.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M751.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="797.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M790.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="836.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M829.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="875.00" cy="217.00" r="15.40" fill="#087865" opacity="1"/>
-<path d="M868.2 217.0l4.5 4.6l8.9 -9.5" stroke="#ffffff" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="914.00" cy="217.00" r="15.40" fill="#fce8db" opacity="1"/>
-<circle cx="914" cy="217" r="14.4" stroke="#b73e26" stroke-width="2.4" fill="none"/>
-<path d="M909.1 212.1l9.9 9.9m0 -9.9l-9.9 9.9" stroke="#b73e26" stroke-width="2.93" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="1160" y="225" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif" text-anchor="end" font-weight="600" font-size="22" letter-spacing="0" fill="#19353f">17 of 18 correct</text>
+<rect width="830" height="194" rx="12" fill="#eff7f4"/>
+<text x="33" y="39" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif" text-anchor="start" font-weight="650" font-size="20" letter-spacing="0" fill="#102d3b">20 practice samples</text>
+<text x="797" y="39" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif" text-anchor="end" font-weight="500" font-size="16" letter-spacing="0" fill="#334f57">17 correct · 3 errors</text>
+<path d="M33.00 59.00L797.00 59.00" stroke="#b5cec7" stroke-width="1" opacity="1" fill="none" stroke-linecap="round"/>
+<text x="33" y="102" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif" text-anchor="start" font-weight="600" font-size="16" letter-spacing="0" fill="#102d3b">Resistant</text>
+<text x="797" y="102" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif" text-anchor="end" font-weight="600" font-size="16" letter-spacing="0" fill="#a33f1b">0 of 2 correct</text>
+<g transform="translate(158 96.5)"><circle r="10" fill="#a33f1b"/><path d="M-3.2-3.2l6.4 6.4m0-6.4l-6.4 6.4" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(184 96.5)"><circle r="10" fill="#a33f1b"/><path d="M-3.2-3.2l6.4 6.4m0-6.4l-6.4 6.4" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<text x="33" y="156" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif" text-anchor="start" font-weight="600" font-size="16" letter-spacing="0" fill="#102d3b">Susceptible</text>
+<text x="797" y="156" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif" text-anchor="end" font-weight="600" font-size="16" letter-spacing="0" fill="#102d3b">17 of 18 correct</text>
+<g transform="translate(158 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(184 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(210 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(236 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(262 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(288 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(314 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(340 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(366 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(392 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(418 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(444 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(470 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(496 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(522 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(548 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(574 150.5)"><circle r="10" fill="#006b5b"/><path d="M-4 0l2.7 2.8 5.6-5.9" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(600 150.5)"><circle r="10" fill="#a33f1b"/><path d="M-3.2-3.2l6.4 6.4m0-6.4l-6.4 6.4" stroke="#eff7f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
 </svg>
